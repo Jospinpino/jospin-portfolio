@@ -1,83 +1,124 @@
 # Portfolio de Jospin Faleti
 
-Portfolio personnel présentant mon profil, mes compétences, mon parcours et une sélection de projets en développement web, systèmes, réseaux et cybersécurité.
+Ce dépôt contient mon portfolio personnel. Il présente mon profil, mes compétences, mon parcours, mes formations et quelques projets réalisés.
 
-**Démo en ligne :** [jospinpino.github.io/jospin-portfolio](https://jospinpino.github.io/jospin-portfolio/)
+Le site est disponible ici :
 
-## Aperçu
+https://jospinpino.github.io/jospin-portfolio/
 
-Ce site est une page statique conçue pour présenter mon parcours de manière claire, rapide et responsive. Il rassemble notamment :
+## Contenu du site
 
-- une présentation professionnelle ;
-- mes domaines d'expertise ;
-- mes compétences techniques ;
-- mes expériences et mon parcours académique ;
-- mes certifications ;
-- une sélection de projets avec liens vers les démos ou le code source ;
-- mes coordonnées professionnelles.
+- présentation ;
+- domaines de développement, systèmes, réseaux et cybersécurité ;
+- compétences techniques ;
+- expériences professionnelles ;
+- parcours scolaire ;
+- formations ;
+- langues ;
+- projets ;
+- informations de contact.
 
 ## Fonctionnalités
 
-- Design sombre et responsive, adapté aux écrans mobiles, tablettes et ordinateurs ;
-- navigation interne avec liens vers les différentes sections ;
-- animations d'apparition au défilement avec `IntersectionObserver` ;
-- diaporamas automatiques pour les aperçus de projets ;
-- respect de la préférence `prefers-reduced-motion` ;
-- lien d'accès rapide vers le contenu principal ;
-- styles de focus visibles pour la navigation au clavier ;
-- métadonnées SEO et Open Graph ;
-- aucune dépendance JavaScript externe.
+- page responsive pour ordinateur, tablette et mobile ;
+- navigation vers les différentes sections ;
+- apparitions progressives au défilement ;
+- animations discrètes du héros ;
+- titre avec dégradé animé ;
+- diaporamas sur certains projets ;
+- effets au survol des cartes et des boutons ;
+- prise en compte de la préférence de réduction des animations ;
+- navigation clavier avec indicateurs de focus ;
+- métadonnées pour le référencement et les réseaux sociaux.
 
-## Technologies
+## Technologies utilisées
 
-- HTML5 sémantique ;
-- CSS3 avec variables, grille, flexbox et media queries ;
-- JavaScript moderne (`ES6`) ;
-- GitHub Pages pour l'hébergement.
+- HTML5 ;
+- CSS3 ;
+- JavaScript ;
+- GitHub Pages.
 
-## Structure du projet
+Le site ne utilise aucune bibliothèque JavaScript externe.
+
+## Compétences affichées
+
+### Langages
+
+Python, Java, C, C++, PHP, JavaScript, HTML/CSS.
+
+### Développement Web & Mobile
+
+Laravel, React, API REST, Flutter.
+
+### Bases de données
+
+MySQL, SQLite.
+
+### Systèmes, réseaux et sécurité
+
+Linux, mise en réseau, GLPI, sécurité web, initiation aux tests d'intrusion.
+
+### Outils et environnements
+
+Git, GitHub, Docker, VS Code, Android Studio, Figma.
+
+## Projets affichés
+
+- Générateur d'affiches produits ;
+- Pino Restau ;
+- NovaTech Store ;
+- TaskFlow ;
+- TaskFlow API ;
+- File Organizer CLI ;
+- Password Strength Checker ;
+- Expense Analyzer ;
+- Plateforme de réseautage alumni.
+
+## Formations
+
+- WordPress — Learnio, SOS Village d’Enfants — mars 2023 ;
+- Cybersécurité — ICDL Africa, SOS Village d’Enfants — juin 2022.
+
+## Langues
+
+- Français : natif ;
+- Anglais : élémentaire ;
+- Yoruba : intermédiaire ;
+- Fon : intermédiaire.
+
+## Fichiers principaux
 
 ```text
-.
-├── index.html       # Structure, contenu et métadonnées du portfolio
-├── index.css        # Mise en page, composants et responsive
-├── components.css   # Accessibilité et styles globaux complémentaires
-├── index.js         # Animations, diaporamas et ordre des projets
-└── screenshots/     # Captures utilisées dans les aperçus de projets
+index.html       Contenu et structure du portfolio
+index.css        Mise en page, couleurs et responsive
+components.css   Styles d'accessibilité
+index.js         Animations et comportement du site
+screenshots/     Images des projets
 ```
 
-## Lancer le projet localement
+## Ouvrir le site localement
 
-Le portfolio ne nécessite aucune installation de dépendances ni étape de compilation.
+Une installation de dépendances n'est pas nécessaire.
 
-### Avec Python
-
-Depuis la racine du projet :
+Avec Python :
 
 ```bash
 python -m http.server 8000
 ```
 
-Puis ouvrir [http://localhost:8000](http://localhost:8000).
+Puis ouvrir :
 
-### Avec VS Code
+http://localhost:8000
 
-Ouvrir `index.html` avec l'extension **Live Server**, ou utiliser un autre serveur local de votre choix.
+Le fichier `index.html` peut aussi être ouvert directement ou avec l'extension Live Server dans VS Code.
 
 ## Déploiement
 
-Le site est conçu pour être publié avec **GitHub Pages** à la racine du dépôt. Après avoir poussé les modifications sur la branche configurée pour Pages, le site est accessible à l'adresse indiquée dans la section Aperçu.
-
-## Personnalisation
-
-- Modifier les informations personnelles et les sections dans `index.html` ;
-- ajuster les couleurs, les espacements et le responsive dans `index.css` ;
-- modifier les animations ou le comportement des diaporamas dans `index.js` ;
-- ajouter les nouvelles captures dans `screenshots/` puis les référencer dans `index.html`.
+Le site est publié avec GitHub Pages depuis la branche configurée dans les paramètres du dépôt.
 
 ## Contact
 
-- **E-mail :** [jospinfaleti1@gmail.com](mailto:jospinfaleti1@gmail.com)
-- **LinkedIn :** [Jospin Faleti](https://www.linkedin.com/in/jospin-faleti-9a6a0124a)
-- **GitHub :** [Jospinpino](https://github.com/Jospinpino)
-- **WhatsApp :** [+229 0154263266](https://wa.me/2290154263266)
+- E-mail : jospinfaleti1@gmail.com
+- LinkedIn : https://www.linkedin.com/in/jospin-faleti-9a6a0124a
+- GitHub : https://github.com/Jospinpino
+- WhatsApp : https://wa.me/2290154263266
