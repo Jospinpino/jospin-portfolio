@@ -8,7 +8,7 @@ const io = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.05 },
+  { threshold: 0.15 },
 );
 revealEls.forEach((el) => io.observe(el));
 

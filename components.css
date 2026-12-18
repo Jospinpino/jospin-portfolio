@@ -1,5 +1,5 @@
 :root {
-  --focus-ring: #6c8cff;
+  --focus-ring: var(--accent);
 }
 
 *,
@@ -44,7 +44,7 @@ summary,
   z-index: 1000;
   transform: translateY(-160%);
   border-radius: 8px;
-  background: #0b0e17;
+  background: var(--bg-deep);
   color: #ffffff;
   padding: 10px 14px;
   text-decoration: none;
@@ -64,6 +64,7 @@ summary,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
