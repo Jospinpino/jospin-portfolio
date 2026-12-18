@@ -42,6 +42,43 @@ revealEls.forEach((el) => io.observe(el));
 })();
 
 (function () {
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.querySelector("#primary-nav");
+  if (!toggle || !nav) return;
+
+  function closeMenu() {
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Ouvrir le menu");
+    nav.classList.remove("open");
+  }
+
+  toggle.addEventListener("click", function () {
+    var isOpen = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    toggle.setAttribute(
+      "aria-label",
+      isOpen ? "Ouvrir le menu" : "Fermer le menu",
+    );
+    nav.classList.toggle("open", !isOpen);
+  });
+
+  nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 800) closeMenu();
+  });
+})();
+
+(function () {
   var grid = document.querySelector(".project-grid");
   if (!grid) return;
 

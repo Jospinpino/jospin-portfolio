@@ -47,7 +47,18 @@
 
     <header>
       <div class="logo">Jospin <span>Faleti</span></div>
-      <nav aria-label="Navigation principale">
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+      >
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Navigation principale">
         <a href="#about">À propos</a>
         <a href="#skills">Compétences</a>
         <a href="#experience">Expérience</a>
@@ -312,7 +323,7 @@
         <div class="sec-label">Projets</div>
         <h2 class="sec-title">Projets sélectionnés</h2>
         <div class="project-grid">
-          <div class="project-card">
+          <div class="project-card poster-generator-card">
             <div class="project-thumb thumb-1">
               <svg
                 class="project-icon"
