@@ -38,7 +38,7 @@ https://jospinpino.github.io/jospin-portfolio/
 - JavaScript ;
 - GitHub Pages.
 
-Le site ne utilise aucune bibliothèque JavaScript externe.
+Le site n'utilise aucune bibliothèque JavaScript externe.
 
 ## Compétences affichées
 

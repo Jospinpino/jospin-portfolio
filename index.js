@@ -67,7 +67,7 @@ revealEls.forEach((el) => io.observe(el));
   });
 
   document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && nav.classList.contains("open")) {
       closeMenu();
       toggle.focus();
     }
@@ -75,37 +75,5 @@ revealEls.forEach((el) => io.observe(el));
 
   window.addEventListener("resize", function () {
     if (window.innerWidth > 800) closeMenu();
-  });
-})();
-
-(function () {
-  var grid = document.querySelector(".project-grid");
-  if (!grid) return;
-
-  var priority = [
-    "Plateforme de réseautage alumni",
-    "TaskFlow, tableau Kanban",
-    "TaskFlow API",
-  ];
-
-  var cards = Array.from(grid.querySelectorAll(".project-card"));
-  var ordered = [];
-
-  priority.forEach(function (title) {
-    var card = cards.find(function (item) {
-      var heading = item.querySelector("h3");
-      return heading && heading.textContent.trim() === title;
-    });
-    if (card) {
-      ordered.push(card);
-    }
-  });
-
-  cards.forEach(function (card) {
-    if (ordered.indexOf(card) === -1) ordered.push(card);
-  });
-
-  ordered.forEach(function (card) {
-    grid.appendChild(card);
   });
 })();

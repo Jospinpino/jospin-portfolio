@@ -26,17 +26,11 @@
       content="https://jospinpino.github.io/jospin-portfolio/"
     />
     <meta property="og:locale" content="fr_FR" />
-    <meta name="theme-color" content="#0b0e17" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Xanh+Mono:ital@0;1&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="theme-color" content="#0b0d16" />
     <link
       rel="icon"
       type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e17'/%3E%3Ctext x='32' y='42' font-family='Segoe UI, sans-serif' font-weight='800' font-size='26' fill='%236c8cff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d16'/%3E%3Ctext x='32' y='42' font-family='Segoe UI, sans-serif' font-weight='800' font-size='26' fill='%236685ff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E"
     />
 
     <link rel="stylesheet" href="index.css" />
@@ -89,6 +83,11 @@
           </p>
           <div class="hero-actions">
             <a class="btn-primary" href="#projects">Découvrir mes projets</a>
+            <a
+              class="btn-ghost"
+              href="mailto:jospinfaleti1@gmail.com?subject=Demande%20de%20CV&amp;body=Bonjour%20Jospin%2C%0A%0AJe%20souhaiterais%20recevoir%20votre%20CV.%0A%0ACordialement%2C"
+              >Demander mon CV</a
+            >
             <a class="btn-ghost" href="#contact">Me contacter</a>
           </div>
         </div>
@@ -323,8 +322,8 @@
         <div class="sec-label">Projets</div>
         <h2 class="sec-title">Projets sélectionnés</h2>
         <div class="project-grid">
-          <div class="project-card poster-generator-card">
-            <div class="project-thumb thumb-1">
+          <div class="project-card">
+            <div class="project-thumb thumb-9">
               <svg
                 class="project-icon"
                 viewBox="0 0 48 48"
@@ -335,94 +334,32 @@
                 stroke-linejoin="round"
                 aria-hidden="true"
               >
-                <path
-                  d="M14 17V7h20v10M14 35H9a4 4 0 0 1-4-4v-9a5 5 0 0 1 5-5h28a5 5 0 0 1 5 5v9a4 4 0 0 1-4 4h-5"
-                />
-                <path d="M14 29h20v12H14zM35 23h2" />
+                <path d="m4 18 20-10 20 10-20 10L4 18Z" />
+                <path d="M12 22v10c7 6 17 6 24 0V22M42 19v13" />
               </svg>
             </div>
             <div class="project-body">
-              <div class="cat">Automatisation &middot; Python</div>
-              <h3>Générateur d'affiches produits</h3>
-              <p>
-                Automatisation de la création d'affiches pour un revendeur Dell
-                : détourage des photos, gabarits HTML/CSS et génération d'images
-                avec Chrome headless.
-              </p>
-              <span class="project-link disabled">Outil interne client</span>
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="project-thumb slideshow" data-interval="3200">
-              <img
-                src="screenshots/restau-1.jpg"
-                alt="Pino Restau — page d'accueil"
-                class="active"
-              />
-              <img
-                src="screenshots/restau-2.jpg"
-                alt="Pino Restau — menu avec onglets de catégories"
-              />
-              <img
-                src="screenshots/restau-3.jpg"
-                alt="Pino Restau — cave à vins"
-              />
-              <img
-                src="screenshots/restau-4.jpg"
-                alt="Pino Restau — pied de page"
-              />
-            </div>
-            <div class="project-body">
-              <div class="cat">Conception web &middot; JavaScript</div>
-              <h3>Pino Restau, site web de restaurant</h3>
-              <p>
-                Site vitrine complet avec menu interactif, panier, galerie, avis
-                clients et réservation, optimisé pour une expérience mobile
-                claire.
-              </p>
-              <div class="project-actions">
-                <a
-                  class="project-link project-link-demo"
-                  href="https://github.com/Jospinpino/site-restaurant"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Voir le projet sur GitHub
-                  <span aria-hidden="true">↗</span></a
-                >
+              <div class="cat">
+                Projet académique &middot; Laravel &middot; Blade
               </div>
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="project-thumb slideshow" data-interval="3200">
-              <img
-                src="screenshots/shop-1.jpg"
-                alt="NovaTech Store — catalogue"
-                class="active"
-              />
-              <img
-                src="screenshots/shop-2.jpg"
-                alt="NovaTech Store — panier latéral"
-              />
-            </div>
-            <div class="project-body">
-              <div class="cat">E-commerce &middot; JavaScript</div>
-              <h3>NovaTech Store</h3>
+              <h3>Plateforme de réseautage alumni</h3>
               <p>
-                Boutique de démonstration avec catalogue filtrable, panier
-                persistant, gestion des quantités et stockage local, sans
-                dépendance externe.
+                Plateforme permettant aux anciens étudiants de créer un profil,
+                retrouver des contacts, consulter des offres, candidater,
+                échanger et rejoindre des groupes. Le projet comprend une API
+                REST et 269 tests automatisés.
               </p>
               <div class="project-actions">
                 <a
                   class="project-link project-link-demo"
-                  href="https://jospinpino.github.io/jospin-portfolio/technova-shop.html"
+                  href="https://alumni-network-1-8hpw.onrender.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Voir la démo <span aria-hidden="true">↗</span></a
                 >
                 <a
                   class="project-link project-link-source"
-                  href="https://github.com/Jospinpino/jospin-portfolio/blob/main/technova-shop.html"
+                  href="https://github.com/Jospinpino/Plateforme-des-alumni"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Code source <span aria-hidden="true">↗</span></a
@@ -491,14 +428,128 @@
               <h3>TaskFlow API</h3>
               <p>
                 API REST Flask pour la gestion de tâches : opérations CRUD, base
-                SQLite et 12 tests unitaires.
+                SQLite et 13 tests unitaires.
               </p>
               <a
                 class="project-link"
-                href="https://github.com/Jospinpino/jospin-portfolio/tree/main/python-projects/taskflow-api"
+                href="https://github.com/Jospinpino/gestionnaire-taches-api"
                 target="_blank"
+                rel="noopener noreferrer"
                 >Voir le code source →</a
               >
+            </div>
+          </div>
+          <div class="project-card poster-generator-card">
+            <div class="project-thumb thumb-1">
+              <svg
+                class="project-icon"
+                viewBox="0 0 48 48"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M14 17V7h20v10M14 35H9a4 4 0 0 1-4-4v-9a5 5 0 0 1 5-5h28a5 5 0 0 1 5 5v9a4 4 0 0 1-4 4h-5"
+                />
+                <path d="M14 29h20v12H14zM35 23h2" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="cat">Automatisation &middot; Python</div>
+              <h3>Générateur d'affiches produits</h3>
+              <p>
+                Automatisation de la création d'affiches pour un revendeur Dell
+                : détourage des photos, gabarits HTML/CSS et génération d'images
+                avec Chrome headless.
+              </p>
+              <span class="project-link disabled">Outil interne client</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-thumb slideshow" data-interval="3200">
+              <img
+                src="screenshots/restau-1.jpg"
+                alt="Pino Restau — page d'accueil"
+                class="active"
+              />
+              <img
+                src="screenshots/restau-2.jpg"
+                alt="Pino Restau — menu avec onglets de catégories"
+              />
+              <img
+                src="screenshots/restau-3.jpg"
+                alt="Pino Restau — cave à vins"
+              />
+              <img
+                src="screenshots/restau-4.jpg"
+                alt="Pino Restau — pied de page"
+              />
+            </div>
+            <div class="project-body">
+              <div class="cat">Conception web &middot; JavaScript</div>
+              <h3>Pino Restau, site web de restaurant</h3>
+              <p>
+                Site vitrine complet avec menu interactif, panier, galerie, avis
+                clients et réservation, optimisé pour une expérience mobile
+                claire.
+              </p>
+              <div class="project-actions">
+                <a
+                  class="project-link project-link-demo"
+                  href="https://jospinpino.github.io/site-restaurant/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Voir la démo <span aria-hidden="true">↗</span></a
+                >
+                <a
+                  class="project-link project-link-source"
+                  href="https://github.com/Jospinpino/site-restaurant"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Code source <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-thumb slideshow" data-interval="3200">
+              <img
+                src="screenshots/shop-1.jpg"
+                alt="NovaTech Store — catalogue"
+                class="active"
+              />
+              <img
+                src="screenshots/shop-2.jpg"
+                alt="NovaTech Store — panier latéral"
+              />
+            </div>
+            <div class="project-body">
+              <div class="cat">E-commerce &middot; JavaScript</div>
+              <h3>NovaTech Store</h3>
+              <p>
+                Boutique de démonstration avec catalogue filtrable, panier
+                persistant, gestion des quantités et stockage local, sans
+                dépendance externe.
+              </p>
+              <div class="project-actions">
+                <a
+                  class="project-link project-link-demo"
+                  href="https://jospinpino.github.io/jospin-portfolio/technova-shop.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Voir la démo <span aria-hidden="true">↗</span></a
+                >
+                <a
+                  class="project-link project-link-source"
+                  href="https://github.com/Jospinpino/jospin-portfolio/blob/main/technova-shop.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Code source <span aria-hidden="true">↗</span></a
+                >
+              </div>
             </div>
           </div>
           <div class="project-card">
@@ -528,6 +579,7 @@
                 class="project-link"
                 href="https://github.com/Jospinpino/jospin-portfolio/tree/main/python-projects/file-organizer-cli"
                 target="_blank"
+                rel="noopener noreferrer"
                 >Voir le code source →</a
               >
             </div>
@@ -560,6 +612,7 @@
                 class="project-link"
                 href="https://github.com/Jospinpino/jospin-portfolio/tree/main/python-projects/password-strength-checker"
                 target="_blank"
+                rel="noopener noreferrer"
                 >Voir le code source →</a
               >
             </div>
@@ -594,53 +647,9 @@
                 class="project-link"
                 href="https://github.com/Jospinpino/jospin-portfolio/tree/main/python-projects/expense-analyzer"
                 target="_blank"
+                rel="noopener noreferrer"
                 >Voir le code source →</a
               >
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="project-thumb thumb-9">
-              <svg
-                class="project-icon"
-                viewBox="0 0 48 48"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="m4 18 20-10 20 10-20 10L4 18Z" />
-                <path d="M12 22v10c7 6 17 6 24 0V22M42 19v13" />
-              </svg>
-            </div>
-            <div class="project-body">
-              <div class="cat">
-                Projet académique &middot; Laravel &middot; Blade
-              </div>
-              <h3>Plateforme de réseautage alumni</h3>
-              <p>
-                Plateforme permettant aux anciens étudiants de créer un profil,
-                retrouver des contacts, consulter des offres, candidater,
-                échanger et rejoindre des groupes. Le projet comprend une API
-                REST et 269 tests automatisés.
-              </p>
-              <div class="project-actions">
-                <a
-                  class="project-link project-link-demo"
-                  href="https://alumni-network-1-8hpw.onrender.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Voir la démo <span aria-hidden="true">↗</span></a
-                >
-                <a
-                  class="project-link project-link-source"
-                  href="https://github.com/Jospinpino/Plateforme-des-alumni"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Code source <span aria-hidden="true">↗</span></a
-                >
-              </div>
             </div>
           </div>
         </div>
@@ -654,6 +663,15 @@
             en hybride ou sur site.
           </p>
           <div class="contact-links">
+            <a
+              href="mailto:jospinfaleti1@gmail.com?subject=Demande%20de%20CV&amp;body=Bonjour%20Jospin%2C%0A%0AJe%20souhaiterais%20recevoir%20votre%20CV.%0A%0ACordialement%2C"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                />
+                <path d="M14 2v6h6M8 13h8M8 17h5" /></svg
+              ><span>Demander mon CV</span></a
+            >
             <a href="mailto:jospinfaleti1@gmail.com"
               ><svg viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="3" y="5" width="18" height="14" rx="2" />

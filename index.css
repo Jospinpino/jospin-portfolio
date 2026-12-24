@@ -31,7 +31,9 @@
   --font-mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -513,7 +515,7 @@ nav a:focus-visible::after {
 
 .profile-description {
   max-width: 850px;
-  text-align: justify;
+  text-align: left;
   line-height: 1.9;
   font-size: 16px;
   color: var(--text-secondary);
@@ -742,13 +744,15 @@ nav a:focus-visible::after {
   border: 1px solid var(--border);
   border-radius: 14px;
   transition:
-    border-color 0.2s ease,
-    transform 0.2s ease;
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
 }
 
 .edu-card:hover {
-  border-color: rgba(var(--accent-rgb), 0.35);
-  transform: translateY(-4px);
+  transform: translateY(-6px);
+  border-color: var(--accent-blue);
+  box-shadow: 0 12px 35px rgba(var(--accent-rgb), 0.12);
 }
 
 .edu-card h3 {
@@ -783,15 +787,15 @@ nav a:focus-visible::after {
   border: 1px solid var(--border);
   border-radius: 18px;
   transition:
-    transform 0.25s ease,
-    border-color 0.25s ease,
-    box-shadow 0.25s ease;
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
 }
 
 .project-card:hover {
-  border-color: rgba(var(--accent-rgb), 0.4);
   transform: translateY(-6px);
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.22);
+  border-color: var(--accent-blue);
+  box-shadow: 0 12px 35px rgba(var(--accent-rgb), 0.12);
 }
 
 .project-thumb {
@@ -972,23 +976,6 @@ nav a:focus-visible::after {
   color: var(--text);
 }
 
-.card,
-.edu-card,
-.project-card {
-  transition:
-    transform 0.35s ease,
-    border-color 0.35s ease,
-    box-shadow 0.35s ease;
-}
-
-.card:hover,
-.edu-card:hover,
-.project-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--accent-blue);
-  box-shadow: 0 12px 35px rgba(var(--accent-rgb), 0.12);
-}
-
 /* Contact */
 .contact-box {
   position: relative;
@@ -1103,12 +1090,6 @@ footer {
 
   .poster-generator-card {
     display: none;
-  }
-}
-
-@media (max-width: 720px) {
-  .contact-options {
-    white-space: normal;
   }
 }
 
@@ -1231,6 +1212,10 @@ footer {
 }
 
 @media (max-width: 720px) {
+  .contact-options {
+    white-space: normal;
+  }
+
   .hero {
     grid-template-columns: 1fr;
     gap: 34px;
@@ -1292,11 +1277,7 @@ footer {
 
   .hero p.lead {
     font-size: 16px;
-    text-align: justify;
-    text-align-last: left;
-    text-justify: inter-character;
-    hyphens: auto;
-    word-spacing: normal;
+    text-align: left;
   }
 
   .hero-actions {
@@ -1313,11 +1294,7 @@ footer {
   }
 
   .profile-description {
-    text-align: justify;
-    text-align-last: left;
-    text-justify: inter-character;
-    hyphens: auto;
-    word-spacing: normal;
+    text-align: left;
   }
 
   .fact-list,
